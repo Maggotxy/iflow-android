@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">iFlow Mobile</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="send">发送</string>
+    <string name="message_hint">输入命令...</string>
+    <string name="server_url">服务器地址</string>
+    <string name="server_url_hint">ws://192.168.1.100:8090/acp?peer=iflow</string>
+    <string name="status_connected">已连接</string>
+    <string name="status_disconnected">未连接</string>
+    <string name="status_connecting">连接中...</string>
+    <string name="approve">批准</string>
+    <string name="reject">拒绝</string>
+    <string name="tool_call_title">工具调用确认</string>
+    <string name="tool_call_message">iFlow 需要执行以下操作：</string>
+</resources>

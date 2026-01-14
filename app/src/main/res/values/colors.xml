@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_color">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="secondary_color">#03DAC6</color>
+    <color name="secondary_dark">#018786</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#BDBDBD</color>
+    <color name="gray_dark">#757575</color>
+    <color name="message_user">#6200EE</color>
+    <color name="message_assistant">#FFFFFF</color>
+    <color name="message_tool">#FFF3E0</color>
+    <color name="message_plan">#E8F5E9</color>
+</resources>
